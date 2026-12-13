@@ -1,0 +1,13 @@
+{
+  "background_color": "#101827",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "HAMIM GUILD BOT",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "HAMIM BOT",
+  "start_url": "/",
+  "theme_color": "#101827",
+  "id": "hamim-guild-bot",
+  "description": "HAMIM GUILD BOT Online Application"
+}
